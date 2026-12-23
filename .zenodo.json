@@ -1,0 +1,34 @@
+{
+  "title": "Evaluating open building footprint databases in Mexico City (code)",
+  "upload_type": "software",
+  "description": "Bilingual research notebooks and Python modules for evaluating open building footprint databases against a normalized digital surface model in Mexico City.",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Vargas-Polania, David",
+      "orcid": "0009-0009-4454-3844",
+      "affiliation": "Instituto Politécnico Nacional"
+    },
+    {
+      "name": "Martínez-Ortega, Ma. de los Ángeles",
+      "orcid": "0000-0002-8483-9844",
+      "affiliation": "Instituto Politécnico Nacional"
+    },
+    {
+      "name": "Cerón-Portuguez, Pedro Irving",
+      "orcid": "0000-0001-2338-4110",
+      "affiliation": "Instituto Politécnico Nacional"
+    },
+    {
+      "name": "Sánchez-Vega, Víctor Manuel",
+      "orcid": "0009-0007-6830-0711",
+      "affiliation": "Instituto Politécnico Nacional"
+    }
+  ],
+  "keywords": [
+    "building footprints",
+    "urban digital twin",
+    "spatial data quality",
+    "nDSM"
+  ]
+}
