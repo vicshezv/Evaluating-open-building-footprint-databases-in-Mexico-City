@@ -1,0 +1,19 @@
+name: footprints-cdmx
+channels:
+  - conda-forge
+dependencies:
+  - python=3.13
+  - geopandas>=1.0
+  - rasterio>=1.4
+  - shapely>=2.0
+  - pyogrio
+  - pyproj
+  - pandas
+  - numpy
+  - scipy
+  - pyarrow
+  - orjson
+  - jupyterlab
+  - pip
+  - pip:
+      - overturemaps==2.1.1

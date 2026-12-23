@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the chapter."
+title: "Evaluating open building footprint databases in Mexico City (code)"
+version: "1.0.0"
+abstract: "Notebooks that evaluate open building footprint databases (OpenStreetMap, Microsoft, Google Open Buildings, Overture, GlobalBuildingAtlas) against a normalized digital surface model (nDSM = DSM - DTM). Worked example: Mexico City."
+keywords:
+  - building footprints
+  - urban digital twin
+  - spatial data quality
+  - nDSM
+license: MIT
+repository-code: "https://github.com/vicshezv/Evaluating-open-building-footprint-databases-in-Mexico-City"
+authors:
+  - family-names: Vargas-Polania
+    given-names: David
+    orcid: "https://orcid.org/0009-0009-4454-3844"
+    affiliation: Instituto Politécnico Nacional
+  - family-names: Martínez-Ortega
+    given-names: Ma. de los Ángeles
+    orcid: "https://orcid.org/0000-0002-8483-9844"
+    affiliation: Instituto Politécnico Nacional
+  - family-names: Cerón-Portuguez
+    given-names: Pedro Irving
+    orcid: "https://orcid.org/0000-0001-2338-4110"
+    affiliation: Instituto Politécnico Nacional
+  - family-names: Sánchez-Vega
+    given-names: Víctor Manuel
+    orcid: "https://orcid.org/0009-0007-6830-0711"
+    affiliation: Instituto Politécnico Nacional
+preferred-citation:
+  type: book-section
+  title: "Evaluating open building footprint databases in Mexico City"
+  authors:
+    - family-names: Vargas-Polania
+      given-names: David
+    - family-names: Martínez-Ortega
+      given-names: Ma. de los Ángeles
+    - family-names: Cerón-Portuguez
+      given-names: Pedro Irving
+    - family-names: Sánchez-Vega
+      given-names: Víctor Manuel
+  publisher:
+    name: ECORFAN
+  year: 2026

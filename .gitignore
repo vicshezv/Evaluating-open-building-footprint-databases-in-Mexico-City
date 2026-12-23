@@ -1,0 +1,16 @@
+# inputs and outputs are not versioned (see data/README.md)
+data/*
+!data/README.md
+!data/LEEME.md
+outputs/
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# system and sync files
+desktop.ini
+.DS_Store
+Thumbs.db
+*.bak*
